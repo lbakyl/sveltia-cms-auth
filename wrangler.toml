@@ -1,3 +1,9 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+# learn-english.uk editor (Sveltia CMS) – runtime settings. GITHUB_CLIENT_SECRET is NOT here:
+# it is a Secret in the Cloudflare dashboard (Settings → Variables and Secrets, the runtime box).
+[vars]
+GITHUB_CLIENT_ID = "Ov23lig7xylQUBZfOnNc"
+ALLOWED_DOMAINS = "learn-english-uk.jan-bachelor.workers.dev, englishteachers.cz, learn-english.uk"
